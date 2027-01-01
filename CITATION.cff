@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "caipirinha-2B: State-preserving Ubuntu Shell Emulation for SSH Deception"
+message: "If you use caipirinha-2B, Shadow-VFS, the SCFB benchmark, or the training code, please cite this work."
+type: software
+authors:
+  - family-names: Rosa
+    given-names: Marina
+repository-code: "https://github.com/amphetamarina/caipirinha-2B"
+url: "https://huggingface.co/marinarosa/caipirinha-2B"
+license: Apache-2.0
+year: 2026
+keywords:
+  - ssh-honeypot
+  - cybersecurity-deception
+  - stateful-shell-emulation
+  - rlvr
+  - rewarded-soups
+  - minicpm

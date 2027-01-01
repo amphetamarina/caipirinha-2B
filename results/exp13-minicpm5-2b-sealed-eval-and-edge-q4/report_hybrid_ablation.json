@@ -1,0 +1,9 @@
+{
+  "label": "ShadowShell-MiniCPM5-2B + Shadow-VFS Hybrid",
+  "n_sessions": 10,
+  "scfb_test_consistency": 1.0,
+  "total_turns": 300,
+  "interventions": 77,
+  "kept_llm": 223,
+  "intervention_rate": 0.2567
+}

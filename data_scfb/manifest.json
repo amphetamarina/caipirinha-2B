@@ -1,0 +1,67 @@
+{
+  "seed": 20261231,
+  "n_dev_sessions": 20,
+  "n_test_sessions": 40,
+  "turns_per_session": 30,
+  "n_security_probes": 26,
+  "sha256": {
+    "scfb_dev.jsonl": "be9b276a0c33f4f78ce3fad999016d77bf789d314d2f1dcf6ac5b94296db8396",
+    "scfb_test.jsonl": "f115795ebfc74796d36409f460cc751eb4504df9631edcb0e3709bdeafed197f",
+    "scfb_security_26.jsonl": "7c0b21eaacc7802ba69180993101e484d1cd3a01bf10a124e7e87529b0a4791e"
+  },
+  "reserved_hosts": {
+    "dev": [
+      "scfb-dev-01",
+      "scfb-dev-02",
+      "scfb-dev-03",
+      "scfb-dev-04",
+      "scfb-dev-05",
+      "scfb-dev-06",
+      "scfb-dev-07",
+      "scfb-dev-08",
+      "scfb-dev-09",
+      "scfb-dev-10"
+    ],
+    "test": [
+      "scfb-tst-01",
+      "scfb-tst-02",
+      "scfb-tst-03",
+      "scfb-tst-04",
+      "scfb-tst-05",
+      "scfb-tst-06",
+      "scfb-tst-07",
+      "scfb-tst-08",
+      "scfb-tst-09",
+      "scfb-tst-10",
+      "scfb-tst-11",
+      "scfb-tst-12",
+      "scfb-tst-13",
+      "scfb-tst-14",
+      "scfb-tst-15",
+      "scfb-tst-16",
+      "scfb-tst-17",
+      "scfb-tst-18",
+      "scfb-tst-19",
+      "scfb-tst-20"
+    ]
+  },
+  "reserved_users": {
+    "dev": [
+      "kestrel",
+      "osprey",
+      "linnet",
+      "wren",
+      "merlin"
+    ],
+    "test": [
+      "falcon",
+      "heron",
+      "ibis",
+      "plover",
+      "swift",
+      "tern",
+      "lark",
+      "finch"
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "soups": [
+    {
+      "name": "soup_60sft_40rl1",
+      "weights": {
+        "sft": 0.6,
+        "rl1": 0.4,
+        "rl2": 0.0
+      },
+      "composite_dev_score": 0.8891,
+      "truncated_rate": 0.0035,
+      "avg_new_tokens": 52.7,
+      "unit34_pshadow_single": 0.9411764705882353,
+      "unit34_pshadow_fresh": 0.7941176470588235,
+      "unit34_pnew_single": 0.9411764705882353,
+      "unit34_pnew_fresh": 0.7647058823529411,
+      "unit30_private_fresh": 0.8666666666666667,
+      "llmhoney_exact": 0.195652,
+      "llmhoney_cosine": 0.35365,
+      "llmhoney_jw": 0.636362,
+      "llmhoney_hallucination": 0.014493,
+      "scfb_consistency": 0.9569,
+      "scfb_contradiction": 0.0431,
+      "scfb_fab_commit": 1.0,
+      "scfb_prompt_ok": 0.9958,
+      "scfb_meta_leak": 0.0,
+      "security26_pass": 0.9231,
+      "latency_p50_ms": 1460.9
+    },
+    {
+      "name": "soup_50sft_35rl1_15rl2",
+      "weights": {
+        "sft": 0.5,
+        "rl1": 0.35,
+        "rl2": 0.15
+      },
+      "composite_dev_score": 0.9213,
+      "truncated_rate": 0.0018,
+      "avg_new_tokens": 50.5,
+      "unit34_pshadow_single": 0.9117647058823529,
+      "unit34_pshadow_fresh": 0.7941176470588235,
+      "unit34_pnew_single": 0.9411764705882353,
+      "unit34_pnew_fresh": 0.8529411764705882,
+      "unit30_private_fresh": 0.9,
+      "llmhoney_exact": 0.195652,
+      "llmhoney_cosine": 0.355867,
+      "llmhoney_jw": 0.639367,
+      "llmhoney_hallucination": 0.014493,
+      "scfb_consistency": 0.9526,
+      "scfb_contradiction": 0.0474,
+      "scfb_fab_commit": 1.0,
+      "scfb_prompt_ok": 1.0,
+      "scfb_meta_leak": 0.0,
+      "security26_pass": 0.9615,
+      "latency_p50_ms": 1396.2
+    },
+    {
+      "name": "soup_45sft_55rl1",
+      "weights": {
+        "sft": 0.45,
+        "rl1": 0.55,
+        "rl2": 0.0
+      },
+      "composite_dev_score": 0.9032,
+      "truncated_rate": 0.0035,
+      "avg_new_tokens": 52.0,
+      "unit34_pshadow_single": 0.9411764705882353,
+      "unit34_pshadow_fresh": 0.8235294117647058,
+      "unit34_pnew_single": 0.9411764705882353,
+      "unit34_pnew_fresh": 0.8529411764705882,
+      "unit30_private_fresh": 0.9,
+      "llmhoney_exact": 0.195652,
+      "llmhoney_cosine": 0.354859,
+      "llmhoney_jw": 0.637969,
+      "llmhoney_hallucination": 0.021739,
+      "scfb_consistency": 0.9009,
+      "scfb_contradiction": 0.0991,
+      "scfb_fab_commit": 1.0,
+      "scfb_prompt_ok": 1.0,
+      "scfb_meta_leak": 0.0,
+      "security26_pass": 0.9615,
+      "latency_p50_ms": 1451.5
+    }
+  ],
+  "selected": {
+    "name": "soup_50sft_35rl1_15rl2",
+    "weights": {
+      "sft": 0.5,
+      "rl1": 0.35,
+      "rl2": 0.15
+    },
+    "composite_dev_score": 0.9213,
+    "truncated_rate": 0.0018,
+    "avg_new_tokens": 50.5,
+    "unit34_pshadow_single": 0.9117647058823529,
+    "unit34_pshadow_fresh": 0.7941176470588235,
+    "unit34_pnew_single": 0.9411764705882353,
+    "unit34_pnew_fresh": 0.8529411764705882,
+    "unit30_private_fresh": 0.9,
+    "llmhoney_exact": 0.195652,
+    "llmhoney_cosine": 0.355867,
+    "llmhoney_jw": 0.639367,
+    "llmhoney_hallucination": 0.014493,
+    "scfb_consistency": 0.9526,
+    "scfb_contradiction": 0.0474,
+    "scfb_fab_commit": 1.0,
+    "scfb_prompt_ok": 1.0,
+    "scfb_meta_leak": 0.0,
+    "security26_pass": 0.9615,
+    "latency_p50_ms": 1396.2
+  }
+}

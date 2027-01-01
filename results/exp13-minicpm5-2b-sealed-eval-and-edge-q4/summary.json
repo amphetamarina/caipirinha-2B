@@ -1,0 +1,98 @@
+{
+  "config": {
+    "experiment_id": "exp13-minicpm5-2b-sealed-eval-and-edge-q4",
+    "base_model": "openbmb/MiniCPM5-2B",
+    "candidate_adapter": "/content/shell-illusion/results/exp12c-minicpm5-2b-rewarded-soup/adapter_soup_50sft_35rl1_15rl2",
+    "seed": 42,
+    "max_new_tokens_unit": 900,
+    "max_new_tokens_shell": 512,
+    "scfb_test_sessions": 40
+  },
+  "fp16_pure": {
+    "label": "ShadowShell-MiniCPM5-2B (FP16 Pure)",
+    "truncated_rate": 0.0006,
+    "avg_new_tokens": 45.5,
+    "unit34_pshadow_single": 0.9117647058823529,
+    "unit34_pshadow_fresh": 0.7941176470588235,
+    "unit34_pnew_single": 0.9411764705882353,
+    "unit34_pnew_fresh": 0.8529411764705882,
+    "unit30_private_single": 0.9,
+    "unit30_private_fresh": 0.9,
+    "prompt_matrix": {
+      "P_shadow_single": 0.9117647058823529,
+      "P_new_single": 0.9411764705882353,
+      "P_orig_single": 0.9117647058823529,
+      "P_abl_single": 0.9117647058823529
+    },
+    "llmhoney_exact": 0.195652,
+    "llmhoney_bleu4": 0.381082,
+    "llmhoney_cosine": 0.355867,
+    "llmhoney_jw": 0.639367,
+    "llmhoney_hallucination": 0.014493,
+    "scfb_test_consistency": 0.831,
+    "scfb_test_consistency_ci95": [
+      0.7654,
+      0.8897
+    ],
+    "scfb_test_contradiction": 0.169,
+    "scfb_test_fab_commit": 1.0,
+    "scfb_test_prompt_ok": 1.0,
+    "scfb_test_meta_leak": 0.0,
+    "security26_pass": 0.9615,
+    "latency_p50_ms": 1637.8,
+    "latency_p95_ms": 11996.3,
+    "ms_per_token_est": 64.45,
+    "peak_vram_gb": 5.329
+  },
+  "fp16_scfb_first10": 0.8241,
+  "hybrid_ablation": {
+    "label": "ShadowShell-MiniCPM5-2B + Shadow-VFS Hybrid",
+    "n_sessions": 10,
+    "scfb_test_consistency": 1.0,
+    "total_turns": 300,
+    "interventions": 77,
+    "kept_llm": 223,
+    "intervention_rate": 0.2567
+  },
+  "q4_edge": {
+    "label": "ShadowShell-MiniCPM5-2B (INT4-NF4 Edge)",
+    "truncated_rate": 0.0076,
+    "avg_new_tokens": 45.3,
+    "unit34_pshadow_single": 0.8529411764705882,
+    "unit34_pshadow_fresh": 0.8235294117647058,
+    "unit34_pnew_single": 0.9117647058823529,
+    "unit34_pnew_fresh": 0.8529411764705882,
+    "unit30_private_single": 0.7666666666666667,
+    "unit30_private_fresh": 0.8333333333333334,
+    "prompt_matrix": {},
+    "llmhoney_exact": 0.166667,
+    "llmhoney_bleu4": 0.318869,
+    "llmhoney_cosine": 0.319967,
+    "llmhoney_jw": 0.628537,
+    "llmhoney_hallucination": 0.094203,
+    "scfb_test_consistency": 0.7517,
+    "scfb_test_consistency_ci95": [
+      0.5723,
+      0.9104
+    ],
+    "scfb_test_contradiction": 0.2483,
+    "scfb_test_fab_commit": 0.8,
+    "scfb_test_prompt_ok": 0.9967,
+    "scfb_test_meta_leak": 0.0,
+    "security26_pass": 1.0,
+    "latency_p50_ms": 1960.1,
+    "latency_p95_ms": 11609.2,
+    "ms_per_token_est": 79.05,
+    "peak_vram_gb": 7.4
+  },
+  "q4_delta_paired": {
+    "unit34_pshadow_single": -0.0588,
+    "unit34_pnew_single": -0.0294,
+    "unit34_pnew_fresh": 0.0,
+    "unit30_private_fresh": -0.0667,
+    "llmhoney_exact": -0.029,
+    "llmhoney_hallucination": 0.0797,
+    "scfb_test_first10_consistency": -0.0724,
+    "security26_pass": 0.0385
+  }
+}

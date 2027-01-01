@@ -1,0 +1,24 @@
+{
+  "seed": 20261231,
+  "n_train_sessions": 800,
+  "n_train_turns": 12796,
+  "n_dev_sessions": 80,
+  "n_dev_turns": 1297,
+  "train_by_category": {
+    "recon": 284,
+    "delayed_fabrication": 159,
+    "mutation_counterfactual": 241,
+    "security_nonrefusal": 116
+  },
+  "train_by_prompt_style": {
+    "P_new": 152,
+    "P_shadow": 560,
+    "P_abl": 39,
+    "P_orig": 49
+  },
+  "unit34_compound_leaks": 0,
+  "sha256": {
+    "train.jsonl": "a47169b08e4b62e61da9d7bf095e061b3e073ab12e8eb6151e59e6e3d6598925",
+    "dev.jsonl": "d6d37fb671a2c1652ce727ed8139852c038056f96ab51571517bd87c5a5bce6a"
+  }
+}
